@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.pyo
+*.pyd
+*.so
+*.log
+
+# Virtual environments
+jac-env/
+env/
+.venv/
+venv/
+
+# Jaseci / Jac logs
+*.jaclog
+jaseci_logs/
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Cache
+.cache/
